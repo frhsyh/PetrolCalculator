@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PetroCalc</string>
+
+
+    <string name="author_name">NUR FARAH AISYAH BINTI SHARUDIN</string>
+    <string name="matric_no">2025178939</string>
+    <string name="course_name">CDCS251</string>
+    <string name="github_url">https://github.com/frhsyh/PetrolCalculator</string>
+
+    <string name="copyright_notice">© 2025 Smart Petrol Cost Calculator.</string>
+</resources>

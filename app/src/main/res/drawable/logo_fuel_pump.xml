@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M50,50m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+
+    <!-- Fuel pump body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,25 L55,25 L55,70 L35,70 Z" />
+
+    <!-- Pump window -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M38,28 L52,28 L52,40 L38,40 Z" />
+
+    <!-- Pump base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,70 L58,70 L58,75 L32,75 Z" />
+
+    <!-- Nozzle arm -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,35 L65,35 L65,32 L70,32 L70,50 L65,50 L65,38 L55,38 Z" />
+
+    <!-- Nozzle tip -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M66,48 L74,48 L74,54 L66,54 Z" />
+
+</vector>
